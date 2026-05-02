@@ -33,12 +33,12 @@ Add your GitHub repository link here.
 
 ## Technologies Used
 
-- React.js
+- React
+- Vite
 - React Router DOM
 - Tailwind CSS
 - Recharts
-- Lucide React Icons
-- Vite
+- React Hot Toast
 
 ## Key Features
 
