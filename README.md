@@ -25,7 +25,8 @@ The project can be deployed on Netlify using:
 
 ## Live Link
 
-Add your deployed project link here.
+https://fuad-keen-keeper.netlify.app/
+
 
 ## GitHub Repository Link
 
