@@ -1,0 +1,54 @@
+# KeenKeeper
+
+KeenKeeper is a simple relationship tracking web app for keeping important friends and family close. Users can view friend cards, open a friend details page, log quick check-ins, see a timeline of interactions, and view basic friendship analytics.
+
+## Live Link
+
+Add your deployed project link here.
+
+## GitHub Repository Link
+
+Add your GitHub repository link here.
+
+## Technologies Used
+
+- React.js
+- React Router DOM
+- Tailwind CSS
+- Recharts
+- Lucide React Icons
+- Vite
+
+## Key Features
+
+1. **Friend Dashboard** - Displays realistic friend profiles from a JSON file with status badges, tags, and summary cards.
+2. **Interactive Friend Details** - Each friend has a details page with profile information, relationship goal, quick check-in buttons, and toast messages.
+3. **Timeline and Analytics** - Call, Text, and Video actions are saved to the timeline, can be filtered by type, and are shown in a Recharts pie chart.
+
+## Other Features
+
+- Responsive layout for mobile, tablet, and desktop screens.
+- Loading animation while friend data is fetched.
+- Custom 404 page for invalid routes.
+- Deployment reload support using `_redirects` and `vercel.json`.
+
+## How to Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the local URL shown in the terminal.
+
+## Build Command
+
+```bash
+npm run build
+```
+
+## Deployment Notes
+
+- For Netlify, the `public/_redirects` file is already included.
+- For Vercel, the `vercel.json` rewrite file is already included.
+- After deployment, refresh Home, Timeline, Stats, and Friend Details pages to confirm routing works.
