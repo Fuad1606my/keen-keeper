@@ -1,5 +1,4 @@
-import { createContext, useContext, useEffect, useState } from 'react'
-
+import React, { createContext, useContext, useEffect, useState } from "react";
 const TimelineContext = createContext(null)
 
 export function TimelineProvider({ children }) {
