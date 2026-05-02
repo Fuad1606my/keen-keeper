@@ -1,3 +1,6 @@
+# short project description: 
+KeenKeeper helps users keep track of meaningful friendships, contact goals, and recent interactions through a clean responsive dashboard.
+
 # KeenKeeper
 
 KeenKeeper is a simple relationship tracking web app for keeping important friends and family close. Users can view friend cards, open a friend details page, log quick check-ins, see a timeline of interactions, and view basic friendship analytics.
