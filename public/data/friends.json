@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Aisha Patel",
+    "picture": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80",
+    "email": "aisha.patel@example.com",
+    "days_since_contact": 12,
+    "status": "on-track",
+    "tags": ["college", "travel"],
+    "bio": "Met during a university volunteering project. We still share trip ideas and check in before big travel plans.",
+    "goal": 30,
+    "next_due_date": "2026-04-18"
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "picture": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=80",
+    "email": "emma.wilson@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["family"],
+    "bio": "A supportive cousin who always remembers birthdays and family gatherings. She prefers thoughtful email updates.",
+    "goal": 30,
+    "next_due_date": "2026-02-27"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Nakamura",
+    "picture": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
+    "email": "lisa.nakamura@example.com",
+    "days_since_contact": 45,
+    "status": "overdue",
+    "tags": ["work"],
+    "bio": "Former teammate from the design team. We usually talk about productivity, books, and career goals.",
+    "goal": 21,
+    "next_due_date": "2026-03-05"
+  },
+  {
+    "id": 4,
+    "name": "James Wright",
+    "picture": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+    "email": "james.wright@example.com",
+    "days_since_contact": 26,
+    "status": "almost due",
+    "tags": ["hobby", "travel"],
+    "bio": "Weekend photography partner. We often plan city walks and trade camera tips after shoots.",
+    "goal": 30,
+    "next_due_date": "2026-04-03"
+  },
+  {
+    "id": 5,
+    "name": "David Kim",
+    "picture": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+    "email": "david.kim@example.com",
+    "days_since_contact": 28,
+    "status": "almost due",
+    "tags": ["work"],
+    "bio": "Met through a product workshop. David gives honest feedback and enjoys short monthly catch-ups.",
+    "goal": 30,
+    "next_due_date": "2026-04-01"
+  },
+  {
+    "id": 6,
+    "name": "Olivia Martinez",
+    "picture": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80",
+    "email": "olivia.martinez@example.com",
+    "days_since_contact": 9,
+    "status": "on-track",
+    "tags": ["college", "music"],
+    "bio": "Friend from campus music club. We share playlists and plan small cafe meetups when schedules match.",
+    "goal": 20,
+    "next_due_date": "2026-04-21"
+  },
+  {
+    "id": 7,
+    "name": "Marcus Johnson",
+    "picture": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80",
+    "email": "marcus.johnson@example.com",
+    "days_since_contact": 33,
+    "status": "overdue",
+    "tags": ["gym", "mentor"],
+    "bio": "Training buddy and practical mentor. Marcus is great for quick calls about habits and fitness goals.",
+    "goal": 25,
+    "next_due_date": "2026-03-25"
+  },
+  {
+    "id": 8,
+    "name": "Sarah Chen",
+    "picture": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=80",
+    "email": "sarah.chen@example.com",
+    "days_since_contact": 18,
+    "status": "on-track",
+    "tags": ["school", "close"],
+    "bio": "Old school friend who still sends helpful study resources and personal updates every few weeks.",
+    "goal": 30,
+    "next_due_date": "2026-04-12"
+  }
+]
