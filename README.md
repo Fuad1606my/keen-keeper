@@ -12,6 +12,10 @@ KeenKeeper is a simple relationship tracking web app for keeping important frien
 - Filter timeline entries by interaction type
 - View interaction analytics using a pie chart
 
+## Responsive Design
+
+The layout is designed to work on mobile, tablet, and desktop screen sizes.
+
 ## Deployment
 
 The project can be deployed on Netlify using:
